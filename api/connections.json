@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/codemancer",
   "did": "did:web:lnscorey.github.io:codemancer",
-  "updatedAt": "2026-11-22T14:53:58.509Z",
+  "updatedAt": "2026-11-27T16:34:49.307Z",
   "friends": [
     {
       "id": "friend-2babbbe4",
@@ -10,8 +10,8 @@
       "did": "did:web:lines2code.com:social",
       "displayName": "Corey Lines",
       "handle": "my-profile.local",
-      "avatarUrl": "https://lines2code.com/wp-content/uploads/2026/04/472790698_10170503894710595_2800355422065316916_n.jpg?w=300&auto=format&fit=crop&q=80",
-      "bio": "Welcome to my self-contained corner of the web! Everything here is hosted as static JSON & HTML, managed locally, published & synced from my Webring Studio application, and federated across my group of friends.",
+      "avatarUrl": "media/profile/avatar-5dd65baf2b5555728538.png",
+      "bio": "Welcome to algorithm free social media! This site is my personal, private and corporation free social media profile, created, organized and published using the free and open source Webring Studio application I created.",
       "relationship": [
         "Co-Orchestrator",
         "Summoner",
@@ -25,8 +25,8 @@
   "endorsements": [],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-11-22T14:53:58.509Z",
+    "created": "2026-11-27T16:34:49.307Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "XUij4nv5ZsS9J0Lgeb73OfVPhqXuU_-YafVbMb_7x4CyQz3jzvfDNa8e4X-x8E4mPUISwmZNaQ4LNKlmezxxDQ"
+    "signatureValue": "EBzweBuk7p8k2pcbAjNxlnKFKmOsQvzmHjt5vt1B-d-1pUR_RX9bc_nzv20hkGTxnDaz2Y88i2E6QIsAWMRVBA"
   }
 }
