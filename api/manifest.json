@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/codemancer",
   "did": "did:web:lnscorey.github.io:codemancer",
-  "updatedAt": "2026-11-22T15:23:12.942Z",
+  "updatedAt": "2026-11-27T16:34:40.664Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -13,7 +13,7 @@
   "stats": {
     "albumCount": 2,
     "photoCount": 7,
-    "itemCount": 13,
+    "itemCount": 17,
     "friendCount": 1,
     "webringCount": 0
   },
@@ -28,7 +28,7 @@
       "sha256": "7821aaa51b85f0cd9ad27ac349d3a047df943bd582b9e9b13c3d1739876f1f5c"
     },
     "items": {
-      "sha256": "bb7b386f02fe2da6481e90e03d66f976697b36c76d2dcec75d16b73f2ddc8916"
+      "sha256": "5ba803dd11cd3adf32ae44e0cb41f3a8740ae3f5a25bc3a5b289739fabe34faf"
     },
     "connections": {
       "sha256": "2634e392ebdcceeaccdce54911aa27caa868642b2a7f7b9df5334110033783ff"
@@ -36,8 +36,8 @@
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-11-22T15:23:12.942Z",
+    "created": "2026-11-27T16:34:40.664Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "qWolnMFWgDCD3GlifUQlSMFK2gp0qVESZI1HtGslnV_LgI-8Q0FAa1XD265KsO-Ej9cLAURiaFlsSDu8fyXeDg"
+    "signatureValue": "YCyLUaKTqfBfISf-bZ9XaEeIrrjfHVz3IS5P2XDb6nHlpoGm2AB0T5mhNJjJmXbb133-wObDIh4kGCNmdPM3CQ"
   }
 }
