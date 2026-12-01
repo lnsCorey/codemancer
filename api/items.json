@@ -2,8 +2,66 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/codemancer",
   "did": "did:web:lnscorey.github.io:codemancer",
-  "updatedAt": "2026-11-27T16:34:40.664Z",
+  "updatedAt": "2026-12-01T19:49:49.857Z",
   "items": [
+    {
+      "id": "item-26ffdae2",
+      "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-26ffdae2",
+      "type": "post",
+      "title": "Chronicle XX: Bridges Without Surrender — Bluesky, ActivityPub Passive Mailboxes & Federated Deletion",
+      "targetUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-26ffdae2",
+      "category": "status",
+      "commentary": "An island is peaceful, yet sometimes you want to speak across the open sea without surrendering your lighthouse. **Phases E1 and E2** build zero-trust bridges from **Webring Studio** to both **Bluesky (AT Protocol)** and **Mastodon / the ActivityPub Fediverse** — while keeping your static site as the canonical source of truth.\n\n### 1. Bluesky (AT Protocol) Bridge (Phase E1)\n- **What it allows:** Connect with your Bluesky handle and an App Password (sealed in your OS keychain), cross-post directly from Studio, pull remote likes, reposts, and replies back into Studio, and reply inline.\n- **What it prevents:** Double-posting drudgery or abandoning your own domain just to converse with friends on Bluesky.\n\n### 2. ActivityPub / Fediverse & Passive Hub Mailboxes (Phase E2)\n- **What it allows:** Studio generates and seals an **RSA-2048 HTTP-Signature** keypair locally, emits `api/actor.json` and `api/webfinger.json` on your static site, and signs outbound `Create(Note)` and `Accept(Follow)` deliveries directly from your computer. Pair it with a Hub's passive **`ap-mailbox`** extension (complete with an Admin GUI and automatic handle release on disconnect) to queue inbound follows and replies 24/7 while your laptop is asleep.\n- **What it prevents:** Handing private signing keys, follower graphs, or moderation control to a third-party server — the Hub acts strictly as a dumb holding box until Studio pulls and acknowledges envelopes with an Ed25519 signature.\n\n### 3. Federated Post Deletion\n- **What it allows:** When you delete a cross-posted item in **Posts, Likes & Shares**, Studio asks if you also want it removed remotely — issuing `com.atproto.repo.deleteRecord` to Bluesky and signed `Delete(Tombstone)` activities to ActivityPub followers.\n- **What it prevents:** Orphaned \"ghost posts\" lingering across external networks after you've removed them from your own site.\n\nWith Phases A through E now merged and live across `webring-studio` and `webring-hub-php`, the foundation of the sovereign social web is standing tall. Keep your keys pinned, your vaults backed up, and your signals clear.",
+      "mediaUrl": "",
+      "tags": [
+        "federation",
+        "bluesky",
+        "atproto",
+        "activitypub",
+        "fediverse",
+        "webring-studio",
+        "webring-hub"
+      ],
+      "createdAt": "2026-12-01T19:42:03.847Z"
+    },
+    {
+      "id": "item-7482e01b",
+      "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-7482e01b",
+      "type": "post",
+      "title": "Chronicle XIX: Zero-Trust Community Relays, Multi-Mode Setup, Newsstand & The Music Lab",
+      "targetUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-7482e01b",
+      "category": "status",
+      "commentary": "One of the steepest cliffs on the indie web has always been Day One: asking a new neighbor to configure GitHub tokens or SFTP credentials before they can publish their first thought. In **Phase D** — alongside two new Hub community spaces — we flattened that cliff without sacrificing cryptographic ownership.\n\n### 1. Community Relay Zero-Trust Static Hosting & Multi-Mode Setup Wizard\n- **What it allows:** Any `webring-hub-php` operator can enable the `relay` extension (with an Admin GUI listing hosted sites, clickable links, disk usage, Block/Unblock, Delete, and optional Invite Codes). New users open Studio's **Multi-Mode Setup Wizard**, choose **Community Relay**, **GitHub Pages**, or **SFTP/FTP**, claim a clean `/<handle>` URL, and go live in minutes with incremental SHA-256 delta uploads.\n- **What it prevents:** Platform lock-in and server-side tampering. The Relay never sees your private key, refuses executable scripts (`.php`, CGI) and stray dotfiles, and serves only files signed locally by your Ed25519 key. If you outgrow a Relay, export and move to your own domain anytime.\n\n### 2. Newsstand (`news`) & Music Lab (`music-lab`) Hub Extensions\n- **What it allows:** Communities running `webring-hub-php` can now host a hybrid **RSS + live search Newsstand** (`news`) and a dedicated **Music Lab** listening room (`music-lab`) for sharing tracks, synth prompts, genres, and studio notes — all wired to Studio's one-click **＋ Post** handoffs.\n- **What it prevents:** Fragmenting community curation across closed Discord servers or ad-heavy aggregators while keeping every contribution anchored to members' own static sites.",
+      "mediaUrl": "",
+      "tags": [
+        "community-relay",
+        "setup-wizard",
+        "newsstand",
+        "music-lab",
+        "webring-hub",
+        "webring-studio"
+      ],
+      "createdAt": "2026-12-01T19:42:02.715Z"
+    },
+    {
+      "id": "item-fa0cb398",
+      "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-fa0cb398",
+      "type": "post",
+      "title": "Chronicle XVIII: Unbreakable Keys & Sovereign Timelines — Recovery Vaults, Social Guardians & Local Feed Ranking",
+      "targetUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-fa0cb398",
+      "category": "status",
+      "commentary": "A sovereign identity is only truly yours if you can survive a dead laptop without begging a corporation for a password reset — and a social timeline is only truly yours if you control what rises to the top. Across **Phases A, B, and C**, we hardened both halves of personal autonomy inside **Webring Studio**.\n\n### 1. Portable Recovery Vaults & Ed25519 Seed Phrases (Phase A)\n- **What it allows:** Export your persona's SQLite database, Ed25519 signing key, and settings as an **AES-256-GCM + scrypt** passphrase-encrypted `.webring-vault` file to move cleanly between computers — or derive your signing key deterministically from a paper-friendly **12- or 24-word seed phrase**.\n- **What it prevents:** Permanent identity loss when a hard drive fails or an OS keychain is wiped, and any need to entrust backups to a cloud account or central server.\n\n### 2. M-of-N Social Recovery with Trusted Guardians (Phase C)\n- **What it allows:** Designate *N* trusted friends as **Guardians** with a quorum *M* (such as 2-of-3) in a signed `SocialRecoveryPolicy` published in `did.json`. If you ever lose both your computer and your seed phrase, collecting *M* signed Guardian co-signatures produces a `SocialRecoveryCertificate` that peers and `webring-hub-php` servers verify and accept automatically.\n- **What it prevents:** Both permanent lockout *and* single-point betrayal — no individual Guardian (and no Hub operator) can rotate your key or hijack your identity alone.\n\n### 3. Local Gravity-Decay Feed Ranking & \"Tune My Feed\" (Phase B)\n- **What it allows:** Switch your Neighborhood Feed between **Chronological** and **Smart (Gravity Decay)**, and use **Tune My Feed** sliders to dial in recency decay, mutual-friend boosts, and tag weights — all calculated locally in SQLite.\n- **What it prevents:** Opaque server-side algorithms, engagement-bait amplification, and behavioral tracking. Your attention stays on your machine.\n\n> *\"No cloud holds the master key; no black box curates the hearth.\"*",
+      "mediaUrl": "",
+      "tags": [
+        "identity-recovery",
+        "social-recovery",
+        "ed25519",
+        "feed-ranking",
+        "webring-studio",
+        "indieweb"
+      ],
+      "createdAt": "2026-12-01T19:42:01.566Z"
+    },
     {
       "id": "item-5cc6f511",
       "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-5cc6f511",
@@ -333,8 +391,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-11-27T16:34:40.664Z",
+    "created": "2026-12-01T19:49:49.857Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "SWgoMuxfVb9wB8migVXKYDXI6DjZe5XctrZrjcgCr3MhH9SNvDBamuT7U7dfdGLRSxeBK93d8GwN1RCjIcHEBw"
+    "signatureValue": "8SVB_6U27h6UJijaZ3HEhNIq9KXLAGo4Opw7MQk8kyzjtvspQU_iLH7-1sjLxbrKeOs95VQUkWHwLliCXMV7DA"
   }
 }
