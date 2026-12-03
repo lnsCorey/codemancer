@@ -80,7 +80,7 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-02T20:26:54.630Z",
+    "created": "2026-12-03T14:44:10.940Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
     "signatureValue": "jwCJa7BcAZbTK_m1dF4tscF75pA8XQz9_JYOZFCmdH740SWFAFSHvCknxBOp3IMaPpWR4OVFKWFESOfpLTZhAw"
   }
