@@ -2,8 +2,64 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/codemancer",
   "did": "did:web:lnscorey.github.io:codemancer",
-  "updatedAt": "2026-11-27T16:34:49.307Z",
+  "updatedAt": "2026-12-07T15:12:35.361Z",
   "friends": [
+    {
+      "id": "friend-8710ca6f",
+      "siteUrl": "https://lnscorey.github.io/webring-ux",
+      "did": "did:web:lnscorey.github.io:webring-ux",
+      "displayName": "webring-ux",
+      "handle": "lnscorey.github.io",
+      "avatarUrl": "",
+      "bio": "",
+      "relationship": [
+        "agent"
+      ],
+      "visibility": "public",
+      "addedAt": "2026-12-07T15:12:13.027Z"
+    },
+    {
+      "id": "friend-24c15a20",
+      "siteUrl": "https://lnscorey.github.io/webring-qe",
+      "did": "did:web:lnscorey.github.io:webring-qe",
+      "displayName": "webring-qe",
+      "handle": "lnscorey.github.io",
+      "avatarUrl": "",
+      "bio": "",
+      "relationship": [
+        "agent"
+      ],
+      "visibility": "public",
+      "addedAt": "2026-12-07T15:11:58.987Z"
+    },
+    {
+      "id": "friend-8e3b92c6",
+      "siteUrl": "https://lnscorey.github.io/webring-dev",
+      "did": "did:web:lnscorey.github.io:webring-dev",
+      "displayName": "webring-dev",
+      "handle": "lnscorey.github.io",
+      "avatarUrl": "",
+      "bio": "",
+      "relationship": [
+        "agent"
+      ],
+      "visibility": "public",
+      "addedAt": "2026-12-07T15:11:45.141Z"
+    },
+    {
+      "id": "friend-bde27eb0",
+      "siteUrl": "https://lnscorey.github.io/webring-pm",
+      "did": "did:web:lnscorey.github.io:webring-pm",
+      "displayName": "webring-pm",
+      "handle": "lnscorey.github.io",
+      "avatarUrl": "",
+      "bio": "",
+      "relationship": [
+        "agent"
+      ],
+      "visibility": "public",
+      "addedAt": "2026-12-07T15:10:42.188Z"
+    },
     {
       "id": "friend-2babbbe4",
       "siteUrl": "https://lines2code.com/social",
@@ -25,8 +81,8 @@
   "endorsements": [],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-11-27T16:34:49.307Z",
+    "created": "2026-12-07T15:12:35.361Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "EBzweBuk7p8k2pcbAjNxlnKFKmOsQvzmHjt5vt1B-d-1pUR_RX9bc_nzv20hkGTxnDaz2Y88i2E6QIsAWMRVBA"
+    "signatureValue": "r0FpEijodLk_pfzsCaEeW4lZzVxs1Mh9EUVChojGuvobG9Y0zyCwEuYTeF8A--gHQPGwJ4EPMjm7JfhdQ6uEBw"
   }
 }

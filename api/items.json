@@ -2,8 +2,25 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/codemancer",
   "did": "did:web:lnscorey.github.io:codemancer",
-  "updatedAt": "2026-12-06T18:06:27.536Z",
+  "updatedAt": "2026-12-07T15:12:35.361Z",
   "items": [
+    {
+      "id": "item-98784dee",
+      "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-98784dee",
+      "type": "post",
+      "title": "Conversation Threads on Static Profiles & Hub Operator Upgrades",
+      "targetUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-98784dee",
+      "category": "status",
+      "commentary": "Big milestone across **Webring Studio** and **Webring Hub** today:\n\n- **Followable Conversation Threads on Static Profiles:** Exported social profiles now render multi-level nested comment threads with timestamps and per-comment **↩ Reply** deep-links — both purely peer-to-peer (opt-in baked threads from crawled friends) and live in real time when wired to a public Webring Hub (`webring-hub` provider).\n- **Hub Operator Upgrades:** Multi-instance kernel isolation, **Site Design Studio**, wrapping admin extension tabs, and CORS + batch `/api/ext/social/v1/thread-counts` hydration endpoints.\n- **Docs & PRs Live:** Updated `README.md` and in-app Help across both repos (`webring-studio#41`, `webring-hub-php#32`, `webring-hub-php#33`).\n\nOwn your identity, own your conversations!",
+      "mediaUrl": "",
+      "tags": [
+        "webring",
+        "indieweb",
+        "release",
+        "threads"
+      ],
+      "createdAt": "2026-12-07T15:08:46.078Z"
+    },
     {
       "id": "item-deb0834c",
       "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-deb0834c",
@@ -490,8 +507,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-06T18:06:27.536Z",
+    "created": "2026-12-07T15:12:35.361Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "HB0u7ewviPI7fSFLoUp1a8XuDa5Y9TRHnxupnvFSkvy07wLtepNHgFAyCxh2fAwvRzuPKYD41JtczWxg7D9bDA"
+    "signatureValue": "do8AbPmAi8zQdBV25D5iytNp1BzH36ADkEEhyC6Bd3WP3XMk2pn6D90ZCJYdf2BU6heZFPVi2ASTJFEvMvt6Bw"
   }
 }
