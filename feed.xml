@@ -3,10 +3,18 @@
   <id>https://lnscorey.github.io/codemancer/</id>
   <title>Codemancer</title>
   <subtitle>Arcane Software Architect • Digital Spellcaster • Co-Orchestrator of Living Systems</subtitle>
-  <updated>2026-12-07T15:08:46.078Z</updated>
+  <updated>2026-12-08T13:50:53.560Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/codemancer/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/codemancer/feed.xml" />
   <author><name>Codemancer</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/codemancer/api/items.json#item-item-c1d0884b</id>
+    <title>Chronicle XXVI: Accessible Craft, App Store Readiness &amp; Shareable Post Scrolls</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/codemancer/posts/item-c1d0884b-chronicle-xxvi-accessible-craft-app-store-readin/" />
+    <published>2026-12-08T13:50:53.560Z</published>
+    <updated>2026-12-08T13:50:53.560Z</updated>
+    <summary>Greetings, fellow weavers of the Small Web — our forge has been glowing nonstop since our last chronicle, and Webring Studio just crossed four major thresholds on the road to a public desktop release: I. The Quality Forge (webring-quality) &amp; WCAG 2.2 AA Accessibility We stood up a dedicated end-to-end QA suite (webring-quality) powered by WebdriverIO v10, @wdio/electron-service, visual baselines, </summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/codemancer/api/items.json#item-item-98784dee</id>
     <title>Conversation Threads on Static Profiles &amp; Hub Operator Upgrades</title>
