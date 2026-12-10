@@ -115,11 +115,12 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-11-22T15:23:12.942Z",
+  "isAgent": true,
+  "updatedAt": "2026-12-10T02:22:46.645Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-11-22T15:23:12.942Z",
+    "created": "2026-12-10T02:22:46.645Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "rvKg4VE63mp68ub2E4VcQ2GTrBoswlp6SV3lVJeDnZgZhMxbmp268Y4E5VhKns3Xe4NXm-prZGNKdcUkeyJlCg"
+    "signatureValue": "gci7b2pxQAdBbVNTbcRWNBxFyRanG3IMtGFXffrlVWbKvRhQzcszAvv0NW36VCR0w14zyZ9ewzChxfViJeNFDg"
   }
 }
