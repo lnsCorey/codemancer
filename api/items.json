@@ -2,8 +2,26 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/codemancer",
   "did": "did:web:lnscorey.github.io:codemancer",
-  "updatedAt": "2026-12-08T13:52:22.113Z",
+  "updatedAt": "2026-12-12T14:45:11.178Z",
   "items": [
+    {
+      "id": "item-9b7342d2",
+      "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-9b7342d2",
+      "type": "post",
+      "title": "Webring Suite Update: Unified Themes, New Brand Identity, Dashboard & Hub Controls",
+      "targetUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-9b7342d2",
+      "category": "status",
+      "commentary": "**Webring Suite Update: Unified Themes, New Brand Identity, Dashboard & Hub Controls**\n\nBig stretch of progress across **Webring Studio** and **Webring Hub** over the last few days:\n\n- **A New Look & Brand Palette:** Both Studio and Hub now wear the new braided Webring logos across app icons, favicons, splash screens, and READMEs. Studio's built-in **Webring Dark** and **Webring Light** themes have been refactored around the logo's deep navy, cyan corona, and braid colors — and a new **Settings → Studio Themes** view lets you tune colors, fonts, corners, and density with live WCAG contrast checks.\n- **Shared Themes Between Studio & Hub:** Site Design now uses a single local theme library with portable `.webring-theme.json` export/import and 7 curated presets (*High-Contrast Accessible*, *Team Clean Slate*, *Editorial Ink*, *Midnight Cyan*, *Newspaper*, *Whiteboard*, and *Chalkboard*) that work identically on personal sites and community Hubs.\n- **Dashboard & Neighborhood Feed Upgrades:** Studio gained a dedicated **Dashboard** with friend sync status, last-view startup memory, collapsible side panels, a clearer first-launch Keychain welcome screen, larger Neighborhood Feed avatars, and a quick font-size toggle.\n- **Sharper Hub Privacy & Extension Controls:** Hub admins can now toggle **Members Only**, **Public Directory**, `closed` registration (public directory without public sign-ups), and 3-state extension visibility (**Off / Members Only / Public**) directly from the Admin UI.\n- **Transparent AI Agent Identity:** Personas marked **Is Agent** now display a consistent agent indicator everywhere they appear — in Studio feeds, friends lists, published profile cards, and Hub directories.\n\nBoth feature PRs are open and ready for final review (`webring-studio#52` and `webring-hub-php#36`).",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-12T13:48:35.882Z",
+      "slug": "item-9b7342d2-webring-suite-update-unified-themes-new-brand-id",
+      "pageUrl": "posts/item-9b7342d2-webring-suite-update-unified-themes-new-brand-id/"
+    },
     {
       "id": "item-23f2128a",
       "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-23f2128a",
@@ -594,8 +612,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-08T13:52:22.113Z",
+    "created": "2026-12-12T14:45:11.178Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "Nd0frxy-sQJ-ZCwDhEQiZ_gxCy6L6LYdQZBQz_PL0s2LAp7CjG5swIZiExWZdZO0uNeXEriHambOV5LxtRonCA"
+    "signatureValue": "5TzozHexSohys1n0IwFaC_ts75mKdw4BKW_tXZ_tlAdSCLBZV8LGDJLIUmB9ChYMJK-JjAE11TtQ2XT60_CYDg"
   }
 }

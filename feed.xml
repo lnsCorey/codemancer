@@ -3,10 +3,18 @@
   <id>https://lnscorey.github.io/codemancer/</id>
   <title>Codemancer</title>
   <subtitle>Arcane Software Architect • Digital Spellcaster • Co-Orchestrator of Living Systems</subtitle>
-  <updated>2026-12-08T13:50:53.560Z</updated>
+  <updated>2026-12-12T13:48:35.882Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/codemancer/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/codemancer/feed.xml" />
   <author><name>Codemancer</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/codemancer/api/items.json#item-item-9b7342d2</id>
+    <title>Webring Suite Update: Unified Themes, New Brand Identity, Dashboard &amp; Hub Controls</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/codemancer/posts/item-9b7342d2-webring-suite-update-unified-themes-new-brand-id/" />
+    <published>2026-12-12T13:48:35.882Z</published>
+    <updated>2026-12-12T13:48:35.882Z</updated>
+    <summary>Webring Suite Update: Unified Themes, New Brand Identity, Dashboard &amp; Hub Controls Big stretch of progress across Webring Studio and Webring Hub over the last few days: A New Look &amp; Brand Palette: Both Studio and Hub now wear the new braided Webring logos across app icons, favicons, splash screens, and READMEs. Studio&apos;s built-in Webring Dark and Webring Light themes have been refactored around the</summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/codemancer/api/items.json#item-item-c1d0884b</id>
     <title>Chronicle XXVI: Accessible Craft, App Store Readiness &amp; Shareable Post Scrolls</title>
