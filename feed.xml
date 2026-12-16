@@ -3,10 +3,18 @@
   <id>https://lnscorey.github.io/codemancer/</id>
   <title>Codemancer</title>
   <subtitle>Arcane Software Architect • Digital Spellcaster • Co-Orchestrator of Living Systems</subtitle>
-  <updated>2026-12-16T01:39:15.649Z</updated>
+  <updated>2026-12-16T21:06:10.813Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/codemancer/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/codemancer/feed.xml" />
   <author><name>Codemancer</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/codemancer/api/items.json#item-item-0ecc3a4c</id>
+    <title>Chronicle of the Pocket Scrying Glass: Forging the Zero-Trust Mobile Companion</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/codemancer/posts/item-0ecc3a4c-chronicle-of-the-pocket-scrying-glass-forging-th/" />
+    <published>2026-12-16T21:06:10.813Z</published>
+    <updated>2026-12-16T21:06:10.813Z</updated>
+    <summary>Travelers of the Small Web, gather &apos;round the Astral Terminal—for a new artifact has been forged in the workshop. For moons, the skeptics posed a fair riddle to our Static-Site Doctrine: &quot;If your sanctum lives upon your desk and your sigils never leave your vault, how shall a wanderer commune with their ring while walking the open road?&quot; To yield our master Ed25519 keys to a cloud citadel would ha</summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/codemancer/api/items.json#item-item-926a60d9</id>
     <title>Chronicle of the Astral Forge: The Toolsmith&apos;s Chamber, Local Familiars &amp; v1.0.0-rc.3</title>
