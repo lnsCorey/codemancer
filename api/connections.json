@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/codemancer",
   "did": "did:web:lnscorey.github.io:codemancer",
-  "updatedAt": "2026-12-13T12:11:55.432Z",
+  "updatedAt": "2026-12-16T02:33:54.916Z",
   "friends": [
     {
       "id": "friend-24c15a20",
@@ -54,22 +54,22 @@
   "webrings": [],
   "endorsements": [
     {
-      "id": "end-79f560f3dccf5c60b632be9b369bcfa772567d554561f5b8d2a1bf8b2b9676c6",
+      "id": "end-1f260f0acd62d1eb9700bae87becbf06c20790818213d211edc27480b10f524a",
       "targetCanonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-c1d0884b",
       "authorSiteUrl": "https://lnscorey.github.io/webring-pm",
       "authorName": "Pete the PM",
       "authorAvatarUrl": "https://lnscorey.github.io/webring-pm/media/profile/avatar-a93704d593483ecb618f.png",
       "type": "comment",
       "commentary": "Huge sprint across the whole guild — getting Apache 2.0, WCAG 2.2 AA, MAS sandbox readiness, and shareable post pages all landed in one wave sets us up cleanly for MacBook TestFlight and our first Mac App Store release.",
-      "sourceItemUrl": "https://lnsCorey.github.io/webring-pm/api/items.json#item-item-80a29694",
+      "sourceItemUrl": "https://lnscorey.github.io/webring-pm/api/items.json#item-item-80a29694",
       "createdAt": "2026-12-08T13:51:23.649Z",
       "verifiedSignature": true
     }
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-13T12:11:55.432Z",
+    "created": "2026-12-16T02:33:54.916Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "hQWPIRAjxkibu6Gj_nNI-9JDgdabQnYdIDCdcNkNVeNhyaaXt9-FzDg-JjWNLJN0yLI7AExZyZGbVYDDzdxUCw"
+    "signatureValue": "PcMhFxhuC8HywSdKlZtZpW3OZXJYx1TDGeGQ4o03l1CNW0Ls42Ltuvk0naPfhQbvLawqCWPinHdujlQXJ1rvCg"
   }
 }
