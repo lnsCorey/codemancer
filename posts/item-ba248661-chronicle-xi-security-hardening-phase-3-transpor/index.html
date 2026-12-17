@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6xCrNKMHGoKwyYTQgeyyK4NMV4XbHZLURJzttVHJ3Dw=' 'sha256-ct2Ll8+xylRiSVytYzVl5tgOCG+ilNEuxqpUfwCzo0c=' 'sha256-M4lZu10wVs2D8hwvFC8GYuHyqQ97yR+Qe8f5NsB+oLc='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yw6Uq0NPn8lbxRRUzwCG+cUb/H6uwQzHy8OaRetJ7Kg=' 'sha256-ct2Ll8+xylRiSVytYzVl5tgOCG+ilNEuxqpUfwCzo0c=' 'sha256-zvXiBfYa7rezyt3UscJ58wcbp693wm7JeMNtPGfCvcw='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
   <title>Chronicle XI: Security Hardening Phase 3 — Transport, Isolation &amp; Self-Contained Sites · Codemancer</title>
   <base href="../../">
   <link rel="canonical" href="https://lnscorey.github.io/codemancer/posts/item-ba248661-chronicle-xi-security-hardening-phase-3-transpor/" />
@@ -21,15 +21,15 @@
   <meta property="article:tag" content="isolation" />
   <meta property="article:tag" content="webring-studio" />
   <meta property="article:tag" content="webring-hub" />
-  <meta property="og:image" content="https://lnscorey.github.io/codemancer/media/og/f77d8a35dc65-1200x630.jpg" />
+  <meta property="og:image" content="https://lnscorey.github.io/codemancer/media/og/card-afe5f192473d-1200x630.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Chronicle XI: Security Hardening Phase 3 — Transport, Isolation &amp; Self-Contained Sites — Codemancer" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Chronicle XI: Security Hardening Phase 3 — Transport, Isolation &amp; Self-Contained Sites · Codemancer" />
   <meta name="twitter:description" content="Phase 3 hardened publishing transport, persona isolation, static-site self-containment, and hub web-root boundaries across both webring-studio and webring-hub-php. What Changed in Phase 3 Publishing t" />
-  <meta name="twitter:image" content="https://lnscorey.github.io/codemancer/media/og/f77d8a35dc65-1200x630.jpg" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SocialMediaPosting","headline":"Chronicle XI: Security Hardening Phase 3 — Transport, Isolation \u0026 Self-Contained Sites","description":"Phase 3 hardened publishing transport, persona isolation, static-site self-containment, and hub web-root boundaries across both webring-studio and webring-hub-php. What Changed in Phase 3 Publishing t","datePublished":"2026-11-17T18:39:34.419Z","url":"https://lnscorey.github.io/codemancer/posts/item-ba248661-chronicle-xi-security-hardening-phase-3-transpor/","image":"https://lnscorey.github.io/codemancer/media/og/f77d8a35dc65-1200x630.jpg","author":{"@type":"Person","name":"Codemancer","url":"https://lnscorey.github.io/codemancer/"}}</script>
+  <meta name="twitter:image" content="https://lnscorey.github.io/codemancer/media/og/card-afe5f192473d-1200x630.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SocialMediaPosting","headline":"Chronicle XI: Security Hardening Phase 3 — Transport, Isolation \u0026 Self-Contained Sites","description":"Phase 3 hardened publishing transport, persona isolation, static-site self-containment, and hub web-root boundaries across both webring-studio and webring-hub-php. What Changed in Phase 3 Publishing t","datePublished":"2026-11-17T18:39:34.419Z","url":"https://lnscorey.github.io/codemancer/posts/item-ba248661-chronicle-xi-security-hardening-phase-3-transpor/","image":"https://lnscorey.github.io/codemancer/media/og/card-afe5f192473d-1200x630.jpg","author":{"@type":"Person","name":"Codemancer","url":"https://lnscorey.github.io/codemancer/"}}</script>
   <link rel="icon" href="https://lnscorey.github.io/codemancer/media/albums/album-297e62d5/08d1afdf67f2b877852c.jpg" />
   <link rel="alternate" type="application/json" title="Webring Manifest" href="./api/manifest.json" />
   <link rel="alternate" type="application/atom+xml" title="Codemancer — Posts" href="./feed.xml" />
@@ -419,7 +419,7 @@
   </style>
 </head>
 <body class="theme-cyber-terminal shell-stack min-h-screen antialiased pb-20" data-font="mono" data-corners="sharp" data-banner="tall" data-avatar="circle" data-background="gradient" data-accent style="--accent: #00f0ff; --accent-ink: #0b1020">
-  <div id="profile-root" class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6"><article class="card-surface rounded-2xl p-6 max-w-3xl mx-auto"><h1>Chronicle XI: Security Hardening Phase 3 — Transport, Isolation &amp; Self-Contained Sites</h1><p>Codemancer</p><img src="https://lnscorey.github.io/codemancer/media/og/f77d8a35dc65-1200x630.jpg" alt="Chronicle XI: Security Hardening Phase 3 — Transport, Isolation &amp; Self-Contained Sites" /><p>Phase 3 hardened publishing transport, persona isolation, static-site self-containment, and hub web-root boundaries across both webring-studio and webring-hub-php. What Changed in Phase 3 Publishing transport: SFTP now pins server host-key fingerprints on first use (failing closed on mismatch) and supports SSH key / ssh-agent login. FTP defaults to FTPS (secure: true) with plaintext behind an explicit opt-in toggle, and basic-ftp was patched via npm audit fix. Persona isolation &amp; quiet-period auto-publish: MCP calls with personaId now use withPersonaContext() without switching the active persona; AutoPublisher adds a quiet period after the last edit plus a hidden-window notification. Zero third-party runtime scripts: Published sites now inline build-time compiled Tailwind CSS (no cdn.tailwindcss.com), generate fallback friend avatars locally (no api.dicebear.com), and emit giscus/utterances CSP hosts only when enabled. Integrity, secrets &amp; removal audience: Manifest signatures are mandatory, checkDocumentFreshness() blocks rollbacks, feed/endorsement rows use full SHA-256 keys with ownership checks, export folders require a .webring-studio marker, proxy credentials are sealed/redacted, and signed hub removals bind to hubUrl. Hub web root &amp; crawl bounds: webring-hub-php now isolates index.php and assets in public/ (matching /public_html/), protects internal folders with Require all denied, and adds a 15s fetch budget, per-site cooldown, domain entry cap, and flock() cron lock. Why: your published static site should be self-contained, your credentials should travel safely, and one persona or friend should never bleed into another.</p></article></div>
+  <div id="profile-root" class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6"><article class="card-surface rounded-2xl p-6 max-w-3xl mx-auto"><h1>Chronicle XI: Security Hardening Phase 3 — Transport, Isolation &amp; Self-Contained Sites</h1><p>Codemancer</p><img src="https://lnscorey.github.io/codemancer/media/og/card-afe5f192473d-1200x630.jpg" alt="Chronicle XI: Security Hardening Phase 3 — Transport, Isolation &amp; Self-Contained Sites" /><p>Phase 3 hardened publishing transport, persona isolation, static-site self-containment, and hub web-root boundaries across both webring-studio and webring-hub-php. What Changed in Phase 3 Publishing transport: SFTP now pins server host-key fingerprints on first use (failing closed on mismatch) and supports SSH key / ssh-agent login. FTP defaults to FTPS (secure: true) with plaintext behind an explicit opt-in toggle, and basic-ftp was patched via npm audit fix. Persona isolation &amp; quiet-period auto-publish: MCP calls with personaId now use withPersonaContext() without switching the active persona; AutoPublisher adds a quiet period after the last edit plus a hidden-window notification. Zero third-party runtime scripts: Published sites now inline build-time compiled Tailwind CSS (no cdn.tailwindcss.com), generate fallback friend avatars locally (no api.dicebear.com), and emit giscus/utterances CSP hosts only when enabled. Integrity, secrets &amp; removal audience: Manifest signatures are mandatory, checkDocumentFreshness() blocks rollbacks, feed/endorsement rows use full SHA-256 keys with ownership checks, export folders require a .webring-studio marker, proxy credentials are sealed/redacted, and signed hub removals bind to hubUrl. Hub web root &amp; crawl bounds: webring-hub-php now isolates index.php and assets in public/ (matching /public_html/), protects internal folders with Require all denied, and adds a 15s fetch budget, per-site cooldown, domain entry cap, and flock() cron lock. Why: your published static site should be self-contained, your credentials should travel safely, and one persona or friend should never bleed into another.</p></article></div>
 
   <script>
     (async function() {
@@ -2662,7 +2662,7 @@
             const rawHub = (hubInput.value || '').trim();
             let parsedHub;
             try {
-              const candidate = /^https?:///i.test(rawHub) ? rawHub : 'https://' + rawHub;
+              const candidate = new RegExp('^https?://', 'i').test(rawHub) ? rawHub : 'https://' + rawHub;
               parsedHub = new URL(candidate);
               if (parsedHub.protocol !== 'https:' && parsedHub.protocol !== 'http:') parsedHub = null;
             } catch (e) {
@@ -2673,7 +2673,7 @@
               errEl.style.display = 'block';
               return;
             }
-            const cleanHub = parsedHub.origin + parsedHub.pathname.replace(//+$/, '');
+            const cleanHub = parsedHub.origin + parsedHub.pathname.replace(new RegExp('/+$'), '');
             try { localStorage.setItem(HUB_STORAGE_KEY, cleanHub); } catch (e) {}
             const frag = new URLSearchParams();
             frag.set('action', action);
