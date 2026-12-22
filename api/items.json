@@ -2,8 +2,29 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/codemancer",
   "did": "did:web:lnscorey.github.io:codemancer",
-  "updatedAt": "2026-12-16T21:13:40.230Z",
+  "updatedAt": "2026-12-22T17:02:44.676Z",
   "items": [
+    {
+      "id": "item-1c868c85",
+      "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-1c868c85",
+      "type": "post",
+      "audience": "public",
+      "title": "Chronicle of the Astral Forge: The True Name of Circle Studio & the Casting of v1.0.0-rc.4",
+      "targetUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-1c868c85",
+      "category": "status",
+      "commentary": "Hear ye, travelers of the Small Web — the Astral Forge has burned brightly through the winter solstice, and a new sigil has been struck upon the anvil: **Circle Studio `v1.0.0-rc.4`**.\n\n> *\"Your circle is yours. The wider world is an invitation, not a requirement.\"*\n\n### The Rite of Renaming\nAs every seasoned mage knows, a true name shapes the spell. Across seventy-one scrolls of source and grimoire, the old name has yielded to **Circle Studio**, and the portal rune `circle://` now answers alongside the ancient `webring://` incantation. Exported recovery vaults now bear the seal of `.circlestudio-vault` (though relics bearing `.webring-vault` remain welcome at the gate). Yet the deeper wards—your local SQLite sanctum, your keychain sigils, and the key-derivation salt—remain untouched, lest any existing persona's identity suffer a tremor in transit.\n\n### Three Rings of Trust & Twin Banners\nThe fellowship hierarchy has been inscribed in clear runes:\n- **Following** — distant sanctums whose public scrolls you read, summoned with a single **`Follow+`** sigil.\n- **Friends** — sworn allies bound by a signed two-way handshake, exchanging X25519 keys to unseal encrypted Friends-Only dispatches.\n- **Your Circle** — the inner sanctum of trusted Friends you hold closest to the hearth.\n\nUpon every published rampart, avatars and banners now bloom full-size inside a scrying lightbox when clicked, and a new **Mobile Banner (2:1)** stands beside the **Desktop Banner (3:1)**, shifting effortlessly via native `<picture>` runes for travelers on pocket screens.\n\n### Quieting the Hubs & Cleansing Stale Visions\nOptional **Webring Hubs** now slumber behind a per-persona ward until summoned—keeping the workshop serene for newcomers without a Hub. When you *do* step into a Hub's **Communities** chamber, the **`List my site`** ritual now gracefully falls back to a signed `/api/members/join` handshake when open portals are barred, the **Prev / Random / Next** ring-walker now rests cleanly below **Your Communities**, and switching personas refreshes the entire workspace scroll so no ghost of a prior persona lingers in view.\n\nMeanwhile, across the wire in **`webring-hub-php`**, fresh wards guard the root compliance pages (`/privacy-policy/`, `/terms/`, `/support/`, `/accessibility/`), multi-persona travelers behind a single IP enjoy a wider rate-limit breath and a separate `nonce:` well, relative `media/` portraits resolve cleanly against their home sanctums, Markdown bios render safely without opening dark XSS fissures, and the Webring Kiosk walks strictly among opted-in travelers while skipping your own reflection.\n\n### The Casting of RC4\nThe tag `v1.0.0-rc.4` (`f8196f4`) has been cast into the GitHub Actions astral forge. The **Build & Test** trial and the **Linux** rune-forge have already returned green; **Windows** and **macOS** vessels are forging as this scroll dries. Back up your vaults, sharpen your signing keys, and step gently into the next age of the sovereign web.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "rc4",
+        "chronicle",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-22T12:21:06.490Z",
+      "slug": "item-1c868c85-chronicle-of-the-astral-forge-the-true-name-of-c",
+      "pageUrl": "posts/item-1c868c85-chronicle-of-the-astral-forge-the-true-name-of-c/"
+    },
     {
       "id": "item-0ecc3a4c",
       "canonicalUrl": "https://lnscorey.github.io/codemancer/api/items.json#item-item-0ecc3a4c",
@@ -722,8 +743,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-16T21:13:40.230Z",
+    "created": "2026-12-22T17:02:44.676Z",
     "verificationMethod": "did:web:lnscorey.github.io:codemancer#key-1",
-    "signatureValue": "9wJSS8VBMiAxDHZeWH0kd3UAHqeLcxDCFrD5QnQ_jZVqJRqa3qBNtwKQOURLvZxUvSiO9XjJBuxImZVNccV8DA"
+    "signatureValue": "IZB7XBs-qtW5LhkWpXW0sIzUG64KcMf5WJepeieM9BCTWkrIwuP-BN3OJUQit3Al1Uwup9orFGk3FZuBch0mDA"
   }
 }
